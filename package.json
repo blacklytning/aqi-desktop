@@ -25,6 +25,17 @@
     "electron": "^41.2.1"
   },
   "dependencies": {
-    "electron-squirrel-startup": "^1.0.1"
-  }
+    "axios": "^1.15.2",
+    "dotenv": "^17.4.2",
+    "electron-squirrel-startup": "^1.0.1",
+    "express": "^5.2.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blacklytning/aqi-desktop.git"
+  },
+  "bugs": {
+    "url": "https://github.com/blacklytning/aqi-desktop/issues"
+  },
+  "homepage": "https://github.com/blacklytning/aqi-desktop#readme"
 }
